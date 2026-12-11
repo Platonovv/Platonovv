@@ -12,5 +12,3 @@
 - [Ozon Simulation](https://github.com/Platonovv/Ozon_Solution) — микросервисы: gRPC, Kafka, шардирование PostgreSQL
 - [Telegram-бот с REST API](https://github.com/Platonovv/AspTelegramBot) — работает на моём VPS
 - [Playable Ad](https://github.com/Platonovv/PlayableAd) — HTML5 playable на Unity
-
-📫 Контакты — в резюме на hh.ru
